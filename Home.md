@@ -18,7 +18,7 @@ A class that configures the Augmented Reality View orientations.
 
 A class that renders an `ARSCNView` or `ARSKView` content with the device's camera stream to generate a video 📹, photo 🌄, Live Photo 🎇 or GIF 🎆.
 
-`class` [`PHLivePhotoPlus`](#)
+`class` [`PHLivePhotoPlus`](https://github.com/AFathi/ARVideoKit/wiki/PHLivePhotoPlus)
 
 A [`PHLivePhoto`](https://developer.apple.com/documentation/photos/phlivephoto) sub-class that contains objects to allow manual exporting of a live photo.
 
