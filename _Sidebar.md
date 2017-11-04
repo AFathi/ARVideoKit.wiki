@@ -1,6 +1,6 @@
 # ARVideoKit Docs
 
-### [Home](https://github.com/AFathi/ARVideoKit/wiki)
+### [Intro](https://github.com/AFathi/ARVideoKit/wiki)
 ## Classes
 ### [ARView](https://github.com/AFathi/ARVideoKit/wiki/ARView)
 ### [RecordAR](https://github.com/AFathi/ARVideoKit/wiki/RecordAR)
