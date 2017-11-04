@@ -10,24 +10,24 @@ Enabling developers to capture videos 📹, photos 🌄, Live Photos 🎇, and G
 
 ## Topics
 ### Classes 
-`class` [`ARView`](https://github.com/AFathi/ARVideoKit/wiki/ARView)
+##### `class` [`ARView`](https://github.com/AFathi/ARVideoKit/wiki/ARView)
 
 A class that configures the Augmented Reality View orientations.
 
-`class` [`RecordAR`](https://github.com/AFathi/ARVideoKit/wiki/RecordAR)
+##### `class` [`RecordAR`](https://github.com/AFathi/ARVideoKit/wiki/RecordAR)
 
 A class that renders an `ARSCNView` or `ARSKView` content with the device's camera stream to generate a video 📹, photo 🌄, Live Photo 🎇 or GIF 🎆.
 
-`class` [`PHLivePhotoPlus`](https://github.com/AFathi/ARVideoKit/wiki/PHLivePhotoPlus)
+##### `class` [`PHLivePhotoPlus`](https://github.com/AFathi/ARVideoKit/wiki/PHLivePhotoPlus)
 
 A [`PHLivePhoto`](https://developer.apple.com/documentation/photos/phlivephoto) sub-class that contains objects to allow manual exporting of a live photo.
 
 ### Protocols 
-`protocol` [`RecordARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
+##### `protocol` [`RecordARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
 
 A protocol that defines the methods triggered when the video recorder status change.
 
-`protocol` [`RenderARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RenderARDelegate)
+##### `protocol` [`RenderARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RenderARDelegate)
 
 A protocol that defines the method triggered when the `ARSCNView` or `ARSKView` content is rendered with the device's camera stream.
 ### References
