@@ -23,7 +23,7 @@ A class that renders an `ARSCNView` or `ARSKView` content with the device's came
 A [`PHLivePhoto`](https://developer.apple.com/documentation/photos/phlivephoto) sub-class that contains objects to allow manual exporting of a live photo.
 
 ### Protocols 
-`protocol` [`RecordARDelegate`](#)
+`protocol` [`RecordARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
 
 A protocol that defines the methods triggered when the video recorder status change.
 
