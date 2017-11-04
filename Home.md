@@ -27,7 +27,7 @@ A [`PHLivePhoto`](https://developer.apple.com/documentation/photos/phlivephoto) 
 
 A protocol that defines the methods triggered when the video recorder status change.
 
-`protocol` [`RenderARDelegate`](#)
+`protocol` [`RenderARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RenderARDelegate)
 
 A protocol that defines the method triggered when the `ARSCNView` or `ARSKView` content is rendered with the device's camera stream.
 ### References
