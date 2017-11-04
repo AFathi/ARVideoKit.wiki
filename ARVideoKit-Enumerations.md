@@ -24,3 +24,6 @@ Indicates the AR recorder status.
 
 #### enum [RecordARMicrophoneStatus](#)
 Indicates the Microphone permission status.
+
+#### struct [ViewAR](#)
+A structure that identifies the application `UIViewController`s and their orientations.
