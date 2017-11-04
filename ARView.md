@@ -13,7 +13,7 @@ Initializes 🌞🍳 a new `ARView` object with an [`ARSCNView`](https://develop
 Initializes 🌞🍳 a new `ARView` object with an [`ARSKView`](https://developer.apple.com/documentation/arkit/arskview) 👾.
 
 ### Configuration
-##### `var` `inputViewOrientations`:[`[ARInputViewOrientation]`](#)
+##### `var` `inputViewOrientations`:[`[ARInputViewOrientation]`](https://github.com/AFathi/ARVideoKit/wiki/ARInputViewOrientation)
 An array of `ARInputViewOrientation` objects that allow customizing the accepted orientations in a `UIViewController` that contains Augmented Reality scenes.
-##### `var` `inputViewOrientationMode`:[`ARInputViewOrientationMode`](#)
+##### `var` `inputViewOrientationMode`:[`ARInputViewOrientationMode`](https://github.com/AFathi/ARVideoKit/wiki/ARInputViewOrientationMode)
 An object that allow customizing which subviews will rotate in a `UIViewController` that contains Augmented Reality scenes.
