@@ -6,10 +6,11 @@
 ## Topics
 ### Initialization
 ##### `init` `(ARSceneKit:ARSCNView)`
-Initializes a new `ARView` object with an [`ARSCNView`](https://developer.apple.com/documentation/arkit/arscnview).
+
+Initializes 🌞🍳 a new `ARView` object with an [`ARSCNView`](https://developer.apple.com/documentation/arkit/arscnview) 🚀.
 
 ##### `init` `(ARSpriteKit:ARSKView)`
-Initializes a new `ARView` object with an [`ARSKView`](https://developer.apple.com/documentation/arkit/arskview).
+Initializes 🌞🍳 a new `ARView` object with an [`ARSKView`](https://developer.apple.com/documentation/arkit/arskview) 👾.
 
 ### Configuration
 ##### `var` `inputViewOrientations`:[`[ARInputViewOrientation]`](#)
