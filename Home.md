@@ -31,4 +31,4 @@ A protocol that defines the methods triggered when the video recorder status cha
 
 A protocol that defines the method triggered when the `ARSCNView` or `ARSKView` content is rendered with the device's camera stream.
 ### References
-[ARVideoKit Enumerations](#) 
+[ARVideoKit Enumerations](https://github.com/AFathi/ARVideoKit/wiki/ARVideoKit-Enumerations) 
