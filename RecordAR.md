@@ -72,7 +72,7 @@ A method that starts or resumes ⏯ recording a video 📹.
 ##### `func` [`record(forDuration duration:TimeInterval, _ finished: ((_ videoPath: URL) -> Swift.Void)? = nil)`](#)
 A method that starts recording a video 📹 with a specified duration ⏳ in seconds.
 ##### `func` `pause()`
-A method that pauses recording a video ⏸📹.
+A method that pauses recording a video ⏸📹. Use [record()](#func-record) to resume.
 ##### `func` [`stopAndExport(_ finished: ((_ videoPath: URL, _ permissionStatus:PHAuthorizationStatus, _ exported:Bool) -> Swift.Void)? = nil)`](#)
 A method that stops ⏹ recording a video 📹 and exports it to the Photo Library 📲💾.
 ##### `func` [`stop(_ finished:((_ videoPath: URL) -> Swift.Void)? = nil)`](#)
