@@ -18,6 +18,8 @@ A protocol method that is triggered when a recorder fails recording.
 
 ### Handling the recorder when application resigns active  
 ##### `func` `recorder(willEnterBackground status:RecordARStatus)`
-A protocol method that is triggered when the application will resign active.
+A protocol method that is triggered when the application will resign active. 
 - status: A [`RecordARStatus`](#) object that returns the AR recorder current status.
 
+##### NOTE
+Check [applicationWillResignActive(_:)](https://developer.apple.com/documentation/uikit/uiapplicationdelegate/1622950-applicationwillresignactive) for more information.
