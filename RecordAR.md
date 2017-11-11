@@ -3,17 +3,17 @@
 `RecordAR` is an [`ARView`](https://github.com/AFathi/ARVideoKit/wiki/ARView) sub-class that renders an `ARSCNView` or `ARSKView` content with the device's camera stream to generate a video 📹, photo 🌄, live photo 🎇 or GIF 🎆.
 
 ***
-| Table of Contents  |
-| ------------------ | 
-|[Initialization](#initialization)|
-|[Delegate Configurations](#delegate-configurations)| 
-|[Audio & Video Devices' Status](#audio--video-devices-status)| 
-|[Video Configurations](#video-configurations)| 
-|[Audio Configurations](#audio-configurations)| 
-|[Media File Configurations](#media-file-configurations)| 
-|[Preparing Methods](#preparing-methods)| 
-|[Capturing Methods](#capturing-methods)| 
-|[Exporting Methods](#exporting-methods)| 
+| Table of Contents  | Description |
+| ------------------ | ------------------ |
+|[Initialization](#initialization)| Initialize `RecordAR` with `ARSCNView` or `ARSKView` |
+|[Delegate Configurations](#delegate-configurations)| Configure `RecordARDelegate` and `RenderARDelegate`|
+|[Audio & Video Devices' Status](#audio--video-devices-status)| Check the media devices' current status |
+|[Video Configurations](#video-configurations)| Configure video and renderer settings |
+|[Audio Configurations](#audio-configurations)| Configure audio settings |
+|[Media File Configurations](#media-file-configurations)| Configure media files compression & caching |
+|[Preparing Methods](#preparing-methods)| Methods to setup `RecordAR` with the new configurations |
+|[Capturing Methods](#capturing-methods)| Methods to capture and record media content |
+|[Exporting Methods](#exporting-methods)| Methods to export capture or recorded media content |
 ## Topics
 ### Initialization
 ##### `init` `(ARSceneKit:ARSCNView)`
