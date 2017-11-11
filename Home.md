@@ -1,6 +1,6 @@
 **Framework**
 # ARVideoKit
-Enabling developers to capture videos 📹, photos 🌄, Live Photos 🎇, and GIFs 🎆 with ARKit content.
+Enabling developers to capture videos 📹, photos 🌄, Live Photos 🎇, and GIFs 🎆 with augmented reality components.
 
 ***
 
