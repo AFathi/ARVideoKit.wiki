@@ -39,8 +39,11 @@ An object that allow configuring when to ask for Microphone permission, if neede
 An object that allow customizing the video frame per second rate. Default is `.auto`.
 ##### `var` `videoOrientation`:[`ARVideoOrientation`](https://github.com/AFathi/ARVideoKit/wiki/ARVideoOrientation)
 An object that allow customizing the video orientation. Default is `.auto`.
+##### `var` `contentMode`:[`ARFrameMode`](#)
+An object that allow customizing the AR content mode. Default is `.auto`.
 ##### `var` `onlyRenderWhileRecording`:`Bool`
 A boolean that enables or disables AR content rendering before recording for image & video processing. Default is `true`.
+
 ### Audio Configurations
 ##### `var` `enableAudio`:`Bool`
 A boolean that enables or disables audio recording. Default is `true`.
