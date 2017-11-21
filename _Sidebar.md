@@ -9,6 +9,7 @@
 #### [RecordARDelegate](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
 #### [RenderARDelegate](https://github.com/AFathi/ARVideoKit/wiki/RenderARDelegate)
 ## Enumerations
+#### enum [ARFrameMode](https://github.com/AFathi/ARVideoKit/wiki/ARFrameMode) 
 #### enum [ARInputViewOrientation](https://github.com/AFathi/ARVideoKit/wiki/ARInputViewOrientation) 
 #### enum [ARInputViewOrientationMode](https://github.com/AFathi/ARVideoKit/wiki/ARInputViewOrientationMode) 
 #### enum [ARVideoFrameRate](https://github.com/AFathi/ARVideoKit/wiki/ARVideoFrameRate) 
