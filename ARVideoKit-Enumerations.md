@@ -4,6 +4,9 @@ Enumerations gives you readable settings `ARVideoKit` framework supports.
 ***
 ## Topics
 ### Enumerations
+#### enum [ARFrameMode](https://github.com/AFathi/ARVideoKit/wiki/ARFrameMode)
+Indicates the AR content mode of a rendered frame.
+
 #### enum [ARInputViewOrientation](https://github.com/AFathi/ARVideoKit/wiki/ARInputViewOrientation)
 Indicates the accepted orientaions in a `UIViewController` that contains AR scenes.
 
