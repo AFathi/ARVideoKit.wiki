@@ -5,7 +5,7 @@ Enabling developers to capture videos 📹, photos 🌄, Live Photos 🎇, and G
 ***
 
 ## Overview
-[ARVideoKit](https://github.com/AFathi/ARVideoKit) framework is using Apple's [ARKit](https://developer.apple.com/documentation/arkit), [AVFoundation](https://developer.apple.com/documentation/avfoundation), [Metal](https://developer.apple.com/documentation/metal) and [CoreMedia](https://developer.apple.com/documentation/coremedia) under the hood to render [`ARSCNView`](https://developer.apple.com/documentation/arkit/arscnview) 🚀 or [`ARSKView`](https://developer.apple.com/documentation/arkit/arskview) 👾 content with the device's camera stream. Enabling developers to easily capture videos 📹, photos 🌄, Live Photos 🎇 and GIFs 🎆.
+[ARVideoKit](https://github.com/AFathi/ARVideoKit) framework uses Apple's [ARKit](https://developer.apple.com/documentation/arkit), [AVFoundation](https://developer.apple.com/documentation/avfoundation), [Metal](https://developer.apple.com/documentation/metal) and [CoreMedia](https://developer.apple.com/documentation/coremedia) under the hood to render [`ARSCNView`](https://developer.apple.com/documentation/arkit/arscnview) 🚀 or [`ARSKView`](https://developer.apple.com/documentation/arkit/arskview) 👾 content with the device's camera stream. Enabling developers to easily capture videos 📹, photos 🌄, Live Photos 🎇 and GIFs 🎆.
 
 
 ## Topics
