@@ -22,6 +22,9 @@ Initializes 🌞🍳 a new `RecordAR` object with an [`ARSCNView`](https://devel
 ##### `init` `(ARSpriteKit:ARSKView)`
 Initializes 🌞🍳 a new `RecordAR` object with an [`ARSKView `](https://developer.apple.com/documentation/arkit/arskview) 👾.
 
+##### `init` `(SceneKit: SCNView)`
+Initializes 🌞🍳 a new `RecordAR` object with an [`SCNView`](https://developer.apple.com/documentation/scenekit/scnview) 🎲.
+
 ### Delegate Configurations
 ##### `var` `delegate`:[`RecordARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
 An object that passes the AR video recorder errors and status through the protocol methods.
