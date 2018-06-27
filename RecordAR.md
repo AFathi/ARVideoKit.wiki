@@ -23,7 +23,7 @@ Initializes 🌞🍳 a new `RecordAR` object with an [`ARSCNView`](https://devel
 Initializes 🌞🍳 a new `RecordAR` object with an [`ARSKView `](https://developer.apple.com/documentation/arkit/arskview) 👾.
 
 ##### `init` `(SceneKit: SCNView)`
-Initializes 🌞🍳 a new `RecordAR` object with an [`SCNView`](https://developer.apple.com/documentation/scenekit/scnview) 🎲.
+Initializes 🌞🍳 a new `RecordAR` object with a [`SCNView`](https://developer.apple.com/documentation/scenekit/scnview) 🎲.
 
 ### Delegate Configurations
 ##### `var` `delegate`:[`RecordARDelegate`](https://github.com/AFathi/ARVideoKit/wiki/RecordARDelegate)
