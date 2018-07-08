@@ -47,7 +47,7 @@ An object that allow customizing the AR content mode. Default is `.auto`.
 ##### `var` `onlyRenderWhileRecording`:`Bool`
 A boolean that enables or disables AR content rendering before recording for image & video processing. Default is `true`.
 ##### `var` `enableAdjustEnvironmentLighting`:`Bool`
-A boolean that enables or disables using envronment light rendering. Default is `false`.
+A boolean that enables or disables using environment light rendering. Default is `false`.
 
 
 ### Audio Configurations
