@@ -46,6 +46,9 @@ An object that allow customizing the video orientation. Default is `.auto`.
 An object that allow customizing the AR content mode. Default is `.auto`.
 ##### `var` `onlyRenderWhileRecording`:`Bool`
 A boolean that enables or disables AR content rendering before recording for image & video processing. Default is `true`.
+##### `var` `enableAdjustEnvironmentLighting`:`Bool`
+A boolean that enables or disables using envronment light rendering. Default is `false`.
+
 
 ### Audio Configurations
 ##### `var` `enableAudio`:`Bool`
