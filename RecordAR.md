@@ -36,7 +36,7 @@ An object that returns the AR recorder current status.
 ##### `var` `micStatus`:[`RecordARMicrophoneStatus`](https://github.com/AFathi/ARVideoKit/wiki/RecordARMicrophoneStatus)
 An object that returns the current Microphone status.
 ##### `var` `requestMicPermission`:[`RecordARMicrophonePermission`](https://github.com/AFathi/ARVideoKit/wiki/RecordARMicrophonePermission)
-An object that allow configuring when to ask for Microphone permission, if needed. Default is `.auto`.
+An object that allow configuring when to ask for Microphone permission, if needed. Default is `.manual`.
 ### Video Configurations
 ##### `var` `fps`:[`ARVideoFrameRate`](https://github.com/AFathi/ARVideoKit/wiki/ARVideoFrameRate)
 An object that allow customizing the video frame per second rate. Default is `.auto`.
