@@ -9,9 +9,10 @@ Enabling developers to capture videos 📹, photos 🌄, Live Photos 🎇, and G
 
 **ARVideoKit** framework simplify the process of:
 
-1. Rendering augmented reality scenes in real-time.
-   - AR with **SpriteKit** content
-   - AR with **SceneKit** content
+1. Rendering scenes in real-time.
+   - Augmented Reality with **SpriteKit** content
+   - Augmented Reality with **SceneKit** content
+   - Game **SceneKit** content
 2. Writing the rendered scenes into a video file.
 3. Starting an audio session.
 4. Writing the audio buffers with the rendered scenes.
