@@ -33,7 +33,7 @@ A class that configures the Augmented Reality View orientations.
 
 ##### `class` [`RecordAR`](https://github.com/AFathi/ARVideoKit/wiki/RecordAR)
 
-A class that renders an `ARSCNView`, `ARSKView`, or `SCNView` content with the device's camera stream to generate a video 📹, photo 🌄, Live Photo 🎇 or GIF 🎆.
+A class that renders an `ARSCNView`, `ARSKView`, or `SCNView` content to generate a video 📹, photo 🌄, Live Photo 🎇 or GIF 🎆.
 
 ##### `class` [`PHLivePhotoPlus`](https://github.com/AFathi/ARVideoKit/wiki/PHLivePhotoPlus)
 
